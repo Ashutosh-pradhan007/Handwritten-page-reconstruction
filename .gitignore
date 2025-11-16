@@ -1,0 +1,31 @@
+# ignore dataset (sensitive)
+data/
+processed/
+outputs/
+models/
+
+# virtual environments
+venv/
+.env/
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# model weights
+*.pth
+*.pt
+
+# Large files
+*.zip
+*.tar
+*.rar
+
+# Colab checkpoints
+.ipynb_checkpoints/
+
+# OS files
+Thumbs.db
+.DS_Store
